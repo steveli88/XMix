@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+*~
+
+# Datasets and generated artifacts
+data/
+checkpoint/
+checkpoints/
+outputs/
+*.log
+
+# Model weights, features, and cached graph data
+*.pt
+*.pth
+*.pth.tar
+*.npy
+*.npz
+
+# Keep optional empty directories documented without committing their contents.
+!data/.gitkeep
