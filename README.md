@@ -80,7 +80,9 @@ Citation details will be added when the XMix paper is publicly available.
 
 This implementation is based on
 [ProMix](https://github.com/Justherozen/ProMix), the IJCAI 2023 method
-“ProMix: Combating Label Noise via Maximizing Clean Sample Utility.”
+“ProMix: Combating Label Noise via Maximizing Clean Sample Utility,” and
+[DivideMix](https://github.com/kiwoongpark/dividemix), the ICML 2020 method
+“DivideMix: Learning with Noisy Labels as Semi-Supervised Learning.”
 
 ## License
 
