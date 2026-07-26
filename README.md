@@ -86,5 +86,5 @@ This implementation is based on
 
 ## License
 
-A license has not yet been selected. Add a `LICENSE` file before announcing a
-public open-source release.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file
+for details.
