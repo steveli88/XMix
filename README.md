@@ -9,12 +9,12 @@ entry points for CIFAR-10/100, CIFAR-N, ANIMAL-10N, and Clothing1M.
 
 ## Installation
 
-Python 3.9 or newer is recommended. Install PyTorch for your CUDA version, then
-install the remaining dependencies:
+Python 3.9 or newer is recommended. Create and activate a Conda environment,
+then install PyTorch for your CUDA version and the remaining dependencies:
 
 ```bash
-python -m venv .venv
-source .venv/bin/activate
+conda create -n xmix python=3.9 -y
+conda activate xmix
 pip install -r requirements.txt
 ```
 
